@@ -72,7 +72,7 @@ const About = () => {
             {/* Story Text */}
             <div className="space-y-6 animate-fade-in-up">
               <h2 className="text-4xl font-bold">
-                The Story of <span className="gradient-text">Auntie Ethel</span>
+                The Story of <span className="gradient-text">Aladdin Bakery</span>
               </h2>
               <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
                 <p>
